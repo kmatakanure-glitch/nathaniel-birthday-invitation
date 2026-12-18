@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a46">
+  <meta name="description" content="You're invited to Nathaniel's birthday party on Saturday, 19 December 2026 at Paradza Homestead. A Fortnite-themed celebration with games, swimming and adventure!">
+  <title>Nathaniel's Birthday Party | Fortnite Celebration</title>
+  <style>
+    :root{--navy:#061638;--blue:#087cf4;--cyan:#39e7ff;--lime:#d9ff00;--white:#f8fbff;--muted:#c7dcff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 50% 0%,#125bb2 0,#071b49 42%,#030b20 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+    .cover{min-height:100svh;display:flex;align-items:center;justify-content:center;position:relative;padding:18px 14px 78px;background:linear-gradient(180deg,rgba(2,12,36,.05),rgba(2,12,36,.6))}
+    .poster-wrap{width:min(100%,570px);margin:auto;position:relative;filter:drop-shadow(0 18px 42px rgba(0,0,0,.55))}
+    .poster{display:block;width:100%;height:auto;border-radius:18px;border:2px solid rgba(75,220,255,.75)}
+    .scroll-cue{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center;color:#fff;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase;text-shadow:0 2px 8px #00102e;animation:bob 1.8s infinite}
+    .scroll-cue span{display:block;font-size:24px;color:var(--lime);line-height:1.3}
+    @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+    main{max-width:900px;margin:0 auto;padding:28px 18px 64px;background:linear-gradient(180deg,rgba(4,18,52,.83),rgba(3,11,32,.96)),url("island-background.webp") center top/cover no-repeat;border-radius:28px 28px 0 0}
+    .eyebrow{text-align:center;color:var(--lime);font-size:12px;letter-spacing:4px;font-weight:900;text-transform:uppercase}
+    h1{text-align:center;text-transform:uppercase;font-size:clamp(34px,8vw,66px);line-height:.98;margin:12px 0 16px;font-weight:1000;letter-spacing:-2px;text-shadow:4px 5px 0 #073c8e,0 0 24px rgba(44,218,255,.55)}
+    h1 em{font-style:normal;color:var(--lime)}
+    .intro{max-width:650px;margin:0 auto 30px;text-align:center;color:#e7f3ff;font-size:17px;line-height:1.7}
+    .panel{border:1px solid rgba(75,220,255,.8);background:linear-gradient(145deg,rgba(10,58,126,.95),rgba(3,18,55,.96));border-radius:22px;padding:22px;box-shadow:0 12px 30px rgba(0,0,0,.25),inset 0 0 22px rgba(0,180,255,.12)}
+    .details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .detail{display:flex;align-items:center;gap:14px;min-height:90px;padding:16px;border:1px solid rgba(67,205,255,.65);border-radius:16px;background:linear-gradient(135deg,rgba(7,39,94,.9),rgba(4,18,52,.9))}
+    .ico{width:48px;height:48px;flex:0 0 48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#08a8ff,#0750c7);box-shadow:0 0 16px rgba(26,191,255,.45);font-size:25px}
+    .detail small{display:block;color:var(--cyan);font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px}
+    .detail strong{font-size:16px;line-height:1.35}
+    .bring{margin-top:18px;text-align:center;border:2px solid var(--lime);background:linear-gradient(110deg,#d9ff00,#a8e900);color:#071b49;border-radius:18px;padding:20px;font-size:clamp(17px,4vw,23px);font-weight:1000;text-transform:uppercase;box-shadow:0 0 24px rgba(217,255,0,.2)}
+    .bring span{display:block;font-size:29px;margin-bottom:5px}
+    .closing{text-align:center;margin:34px auto 0;max-width:620px}
+    .closing h2{font-size:clamp(24px,5vw,38px);margin:0 0 10px;text-transform:uppercase;text-shadow:2px 3px 0 #064aa0}
+    .closing p{color:var(--muted);line-height:1.7;margin:0 0 22px}
+    .rsvp{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 25px;border-radius:999px;background:linear-gradient(110deg,#20d76b,#0baf56);color:#042b24;text-decoration:none;font-weight:1000;text-transform:uppercase;letter-spacing:1px;box-shadow:0 8px 25px rgba(13,220,112,.25);border:2px solid #a5ffca;transition:transform .2s}
+    .rsvp:hover{transform:translateY(-3px)}
+    .phone{font-size:13px;color:#b8d8ff;margin-top:12px}
+    footer{text-align:center;color:#91b8ee;font-size:12px;letter-spacing:1px;padding:24px 12px 30px;border-top:1px solid rgba(73,178,255,.2)}
+    .spark{position:fixed;z-index:-1;width:7px;height:7px;background:var(--lime);box-shadow:0 0 14px var(--cyan);transform:rotate(45deg);opacity:.7}
+    .s1{top:16%;left:5%}.s2{top:32%;right:7%;background:#b344ff}.s3{top:72%;left:8%;background:#23caff}.s4{top:82%;right:9%}
+    @media(max-width:620px){.cover{padding:10px 8px 76px}.poster{border-radius:12px}.details{grid-template-columns:1fr}.detail{min-height:78px}.panel{padding:14px}.intro{font-size:15px}main{padding:24px 13px 48px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-cue{animation:none}}
+  </style>
+</head>
+<body>
+  <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+  <section class="cover" aria-label="Nathaniel's Fortnite birthday invitation cover">
+    <div class="poster-wrap"><img class="poster" src="invitation.webp" alt="Nathaniel's Fortnite-themed birthday invitation with party details"></div>
+    <div class="scroll-cue">Scroll down for party details<span>⌄</span></div>
+  </section>
+  <main id="details">
+    <div class="eyebrow">You're invited · Level up the fun</div>
+    <h1>Nathaniel's <em>Birthday</em> Party!</h1>
+    <p class="intro">Come celebrate Nathaniel's special day filled with fun, games and adventure! Get ready for an unforgettable Fortnite-inspired celebration with friends, swimming and plenty of birthday excitement.</p>
+    <section class="panel" aria-label="Party information">
+      <div class="details">
+        <div class="detail"><div class="ico">📅</div><div><small>Party date</small><strong>Saturday, 19 December 2026</strong></div></div>
+        <div class="detail"><div class="ico">🕙</div><div><small>Party time</small><strong>From 10:00 AM</strong></div></div>
+        <div class="detail"><div class="ico">📍</div><div><small>Party location</small><strong>Paradza Homestead</strong></div></div>
+        <div class="detail"><div class="ico">🎮</div><div><small>Mission</small><strong>Games, fun and adventure!</strong></div></div>
+      </div>
+      <div class="bring"><span>🩱 💦</span>Bring swimming costumes<br>and activities clothing</div>
+    </section>
+    <section class="closing">
+      <h2>Ready, Player One?</h2>
+      <p>Let's make Nathaniel's birthday one to remember. We can't wait to celebrate with you!</p>
+      <a class="rsvp" href="https://wa.me/263783539664?text=Hello%2C%20I%20would%20like%20to%20confirm%20attendance%20for%20Nathaniel%27s%20birthday%20party." target="_blank" rel="noopener">💬 RSVP on WhatsApp</a>
+      <div class="phone">WhatsApp: +263 78 353 9664</div>
+    </section>
+  </main>
+  <footer>★ NATHANIEL'S BIRTHDAY CELEBRATION · 19 DECEMBER 2026 ★</footer>
+</body>
+</html>
